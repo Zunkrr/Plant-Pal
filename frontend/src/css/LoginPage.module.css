@@ -1,0 +1,100 @@
+/*Login Page and Search Bar Styles */
+
+input {
+  background-color: #f9f9f9;
+  color: black;
+  border-radius: 5px;
+  width: 200px;
+  padding: 10px;
+  border-width: 1px;
+  border-style: outset;
+}
+.registerMsg {
+  font-size: 10px;
+  color: black;
+}
+.errorMsg {
+  font-size: 10px;
+  font-family: "Inter", sans-serif;
+  font-weight: bold;
+  color: var(--color-error);
+  font-style: italic;
+}
+
+.inputBox input:focus {
+  border-color: #667eea;
+  outline: none;
+}
+
+.loginBody {
+  font-family: "Inter", sans-serif;
+  background: linear-gradient(
+    135deg,
+    var(--color-accent-light),
+    var(--color-primary)
+  );
+  min-height: 100vh;
+  width: 100vw;
+  margin: auto;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.create_account {
+  font-size: 14px;
+  font-family: "Inter", sans-serif;
+  color: var(--color-text);
+  font-weight: bold;
+}
+
+.wrapper {
+  background-color: var(--color-accent-light);
+  padding: 2.5rem;
+  border-radius: 1rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  width: 100%;
+  max-width: 400px;
+
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+}
+
+.wrapper h1 {
+  font-size: 1.8rem;
+  color: #333;
+  margin-bottom: 1.5rem;
+}
+
+.btn {
+  width: 50%;
+  padding: 10px 20px;
+  background-color: #57ba66;
+  color: white;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #50ae56;
+}
+
+.loginBody {
+  font-family: "Inter", sans-serif;
+  background: linear-gradient(
+    135deg,
+    var(--color-accent-light),
+    var(--color-primary)
+  );
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+}

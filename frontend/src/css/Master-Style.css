@@ -1,0 +1,76 @@
+/* CSS Custom Properties - Color palette and design tokens */
+:root {
+  /* Primary colors - greens for plant theme */
+  --color-primary: #87e194;         /* Main green - primary actions/highlights */
+  --color-primary-dark: #1c624c;    /* Darker variant - headers/emphasis */
+  --color-primary-light: #c8e6c9;   /* Light variant - backgrounds/subtle highlights */
+
+  /* Accent colors - earthy tones for natural aesthetic */
+  --color-accent: #524b37;          /* Earthy brown - secondary elements */
+  --color-accent-light: #fcffec;    /* Cream/off-white - light backgrounds */
+
+  /* Neutral colors - text and backgrounds */
+  --color-bg: #f5f5f5;              /* Soft off-white background - page base */
+  --color-surface: #ffffff;         /* Pure white - cards or containers */
+  --color-text: #0b5351;            /* Dark teal - main text color */
+  --color-text-light: #757575;      /* Medium gray - subtle/secondary text */
+
+  /* Container colors - cards and bordered sections */
+  --color-container-bg: #A7D49B;    /* Light green background - containers */
+  --color-container-border: #92AC86; /* Medium green - container borders */
+
+  /* Status/feedback colors - alerts and notifications */
+  --color-success: #81c784;         /* Green - success messages */
+  --color-error: #e57373;           /* Red - error messages */
+  --color-warning: #ffb74d;         /* Orange - warning messages */
+}
+
+/* Global base styles applied to entire document */
+body {
+  /* Font options - Montserrat chosen for readability */
+  /* font-family: 'Anton', Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+     font-weight: lighter; */
+  font-family: "Montserrat", sans-serif; /* Modern, clean sans-serif */
+  font-weight: bolder;              /* Bold text for emphasis */
+  color: var(--color-text);         /* Use CSS variable for text color */
+  background: linear-gradient(0deg, #fcffec, #c8e6c9); /* Gradient cream to light green */
+  line-height: 1.6;                 /* Comfortable line spacing for readability */
+  min-height: 100vh;                /* Full viewport height minimum */
+  margin: auto;                     /* Center body content */
+}
+
+/* Logo styling in navigation bar */
+#logo {
+  width: 100px;                     /* Fixed logo width */
+  background-color: #fcffecff;      /* Cream background behind logo */
+  border-radius: 10%;               /* Slightly rounded corners */
+  margin-right: 2vw;                /* Space to right of logo */
+  margin-left: 1vw;                 /* Space to left of logo */
+}
+
+/* Main navigation header bar */
+.header_bar {
+  width: 100%;                      /* Full width of viewport */
+  display: flex;                    /* Flexbox for layout */
+  align-items: center;              /* Vertically center items */
+  justify-content: center;          /* Horizontally center content */
+  background-color: #A7D49B;        /* Light green background */
+}
+
+/* Spacing between header navigation items */
+.header_spacing {
+  margin-left: 1.5vw;               /* Left spacing between nav items */
+  margin-right: 1.5vw;              /* Right spacing between nav items */
+}
+
+/* Navigation link styling inside h1 tags */
+h1 a {
+  font-size: 50px;                  /* Large text for main navigation */
+  color: var(--color-text);         /* Dark teal text color */
+  text-decoration: none;            /* Remove underline from links */
+}
+
+/* Navigation link hover effect */
+h1 a:hover {
+  color:#219490;                    /* Brighter teal on hover */
+}

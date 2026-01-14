@@ -1,0 +1,93 @@
+/* Account Header Styles */
+.accountHeader {
+  margin: 2vw;
+  font-size: 80px;
+  display: flex;
+  align-items: center;
+}
+
+#user_icon {
+  padding: 2vw;
+  margin: 2vw;
+  margin-right: 4vw;
+  background-color: var(--color-container-bg);
+  border-radius: 100%;
+  border: 0.5vw solid;
+  height: 5vw;
+  width: 5vw;
+  line-height: 5vw;
+  text-align: center;
+  font-size: 70px;
+}
+
+/* Main Content Styles */
+.textContainer {
+  margin: 2vw;
+  background-color: var(--color-container-bg);
+  border: 1vw solid var(--color-container-border);
+  border-radius: 1vw;;
+}
+
+.textBg {
+  margin: 1vw;
+  background-color: var(--color-accent-light);
+  border-radius: 1vw;
+}
+
+.textBg div {
+  padding: 2vw;
+  font-size: 40px;
+}
+
+#contentSubheader {
+  font-size: 30px;
+}
+
+label {
+  font-size: 30px;
+}
+
+/* Dynamic Element Styles */
+.input {
+  background-color: #f9f9f9;
+  color: black;
+  border-radius: 5px;
+  width: 200px;
+  padding: 10px;
+  margin: 2vw;
+  border-width: 2px;
+  border-style: outset;
+}
+
+button {
+  padding: 10px 20px;
+  margin: 2vw;
+  background-color: #57ba66;
+  color: white;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #50ae56;
+}
+
+#evilButton {
+  padding: 10px 20px;
+  background-color: var(--color-error);
+  color: white;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+#evilButton:hover {
+  background-color: #db5f5f;
+}

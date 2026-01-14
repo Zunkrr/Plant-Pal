@@ -1,0 +1,164 @@
+.searchSection {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  padding: 20px 0;
+  margin-top: 8vh;
+  background: linear-gradient(135deg, rgba(167, 212, 155, 0.1) 0%, rgba(146, 172, 134, 0.1) 100%);
+}
+
+.searchContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 1000px;
+  padding: 0 20px;
+}
+
+.searchContainer h2 {
+  font-size: 5vh;
+  color: #0B5351;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  margin-top: 0vh;
+  margin-left: 0vw;
+  margin-right: 0vw;
+}
+
+.container2 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 90%;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.container2 h1 {
+  font-size: 7vh;
+  margin-top: 0vh;
+  margin-bottom: 0vh;
+}
+
+.container2 p {
+  margin-top: 0vh;
+  font-size: 3vh;
+  margin-bottom: 0.5vh;
+}
+
+.info_box {
+  /**/
+  display: flexbox;
+  width: 80%;
+  background-color: #A7D49B;
+  border: 15px solid #92AC86;
+  border-radius: 10px;
+  padding: 10px;
+  box-sizing: border-box;
+  margin-top: 0vh;
+}
+
+.seperator {
+  display: block;
+  width: 100%;
+  height: 3vh;
+  opacity: 50%;
+  background: linear-gradient(90deg, rgba(88, 190, 67) 30%, rgba(206, 255, 184, 0.1) 100%, rgba(88, 190, 67) 30%);
+  border: 2px solid #69a94c;
+  margin-top: 0vh;
+  margin-bottom: 4vh;
+  box-sizing: border-box;
+}
+
+
+.info_section {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin-left: 7vw;
+}
+
+.info_section h2 {
+   font-size: 5vh;
+}
+
+.info_section p {
+  font-size: 3vh;
+}
+
+.center_logo {
+  display: flex;
+  justify-content: center;
+  margin-bottom: -5vh;
+  /* margin: 20px auto; */
+}
+
+.center_logo img {
+  width: 13vw;
+}
+
+.icon {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 0vh;
+}
+
+.icon img {
+  width: 9vw;
+}
+
+
+
+/*
+#info_box {
+    margin: auto;
+    width: 90%;
+    background-color: #A7D49B;
+    border: 15px, solid,#92AC86;
+}
+
+#left_col {
+    width: 6%;
+    height: 10%;
+}
+
+p {
+    text-align: center;
+    font-size: 40px;
+    font-family: fantasy;
+    font-weight: lighter;
+    color: var(--color-text);
+}
+
+/* Responsive Design for Search Section */
+@media (max-width: 768px) {
+  .searchSection {
+    margin-top: 6vh;
+    padding: 15px 0;
+  }
+  
+  .searchContainer h2 {
+    font-size: 3vh;
+    margin-bottom: 10px;
+  }
+  
+  .searchContainer {
+    max-width: 90%;
+  }
+}
+
+/*Background color
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+}
+*/

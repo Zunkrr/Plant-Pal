@@ -1,0 +1,94 @@
+/* Main container - spans full viewport width */
+.body {
+  display: flex;
+  flex-direction: column;   /* Stack elements vertically */
+  width: 100vw;             /* Full viewport width */
+  height: fit-content;      /* Height adjusts to content */
+  gap: 20px;                /* Space between child elements */
+  padding: 20px;
+  box-sizing: border-box;   /* Include padding in width calculation */
+  margin-top: 0vh;
+  align-items: center;      /* Center items horizontally */
+}
+
+/* Container for plant details and image - horizontal layout */
+.stomach {
+  display: flex;
+  flex-direction: row;      /* Side-by-side layout */
+  justify-content: center;  /* Center content horizontally */
+  align-items: center;      /* Center content vertically */
+  gap: 8vw;                 /* Space between left and right sections */
+}
+
+/* Left section - plant details and search */
+.left {
+  flex: 2;                  /* Takes 2x space compared to right section */
+  display: flex;
+  flex-direction: column;   /* Stack search and features vertically */
+  min-width: 40vw;          /* Minimum 40% of viewport width */
+  height: fit-content;
+  align-items: center;
+  gap: 15px;                /* Space between search and features */
+  background-color: #A7D49B; /* Light green background */
+  border: 10px solid #92AC86; /* Darker green border */
+  padding: 10px;
+  border-radius: 8px;       /* Rounded corners */
+}
+
+/* Search bar container */
+.search {
+  margin-top: 15px;         /* Space above search bar */
+}
+
+/* Plant features list - key-value pairs in grid */
+.plantFeatures {
+  display: grid;
+  grid-template-columns: auto 1fr; /* Label column auto-sized, value column fills remaining space */
+  gap: 0.25rem 1rem;        /* Small vertical gap, larger horizontal gap */
+  align-items: start;       /* Align items to top of grid cells */
+  min-width: 80%;           /* At least 80% width of parent */
+  background-color: #fcffec; /* Light cream background */
+  border-radius: 8px;
+  padding: 10px;
+  margin: 10px;
+}
+
+/* Right section - plant image and favorite button */
+.right {
+  display: flex;
+  flex-direction: column;   /* Stack image and button vertically */
+  flex: 1;                  /* Takes 1x space compared to left section */
+  min-width: 27vw;          /* Minimum 27% of viewport width */
+  height: auto;
+  justify-content: center;  /* Center content vertically */
+  align-items: center;      /* Center content horizontally */
+}
+
+/* Plant image styling */
+.image {
+  min-width: 27vw;          /* Matches parent min-width */
+  height: auto;             /* Maintain aspect ratio */
+  border: 10px solid #92AC86; /* Darker green border */
+  border-radius: 8px;       /* Rounded corners */
+  margin-bottom: 10px;      /* Space below image */
+}
+
+/* Favorite/star button */
+.button {
+  background-color: #A7D49B; /* Light green background */
+  color: #0b5351;           /* Dark teal text */
+  border: none;
+  padding: 10px 20px;
+  text-align: center;
+  text-decoration: none;
+  font-size: 25px;
+  display: inline-block;
+  margin: 4px 2px;
+  cursor: pointer;          /* Show pointer on hover */
+  border-radius: 8px;       /* Rounded corners */
+}
+
+/* Button hover effect */
+.button:hover {
+  background-color: #92AC86; /* Darker green on hover */
+}

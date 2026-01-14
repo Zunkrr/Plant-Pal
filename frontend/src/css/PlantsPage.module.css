@@ -1,0 +1,69 @@
+/* Main page container - centers content vertically */
+.body {
+  display: flex;
+  flex-direction: column;   /* Stack children vertically */
+  align-items: center;      /* Center children horizontally */
+  width: 100%;              /* Full width of parent */
+}
+
+/* Search bar container - aligned to left */
+.search {
+  display: flex;
+  justify-content: flex-start; /* Align search content to left */
+  margin-left: 20px;        /* Left spacing */
+  margin-top: -10px;        /* Pull up slightly (negative margin) */
+  margin-bottom: 20px;      /* Space below search bar */
+}
+
+/* Responsive grid for plant cards */
+.plantGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); /* Auto-fit cards, min 180px wide */
+  gap: 1rem;                /* Space between grid items */
+  width: 100%;              /* Full width of parent */
+  padding: 1rem;            /* Internal padding around grid */
+}
+
+/* Remove underline from plant card links */
+.link {
+  text-decoration: none;    /* No underline on links */
+}
+
+/* Individual plant card styling */
+.plantCard {
+  display: flex;
+  flex-direction: column;   /* Stack image and text vertically */
+  align-items: center;      /* Center content horizontally */
+  text-align: center;       /* Center text */
+  border: 1px solid #ccc;   /* Light gray border */
+  border-radius: 8px;       /* Rounded corners */
+  padding: 0.5rem;          /* Internal padding */
+  background-color: #f9f9f9; /* Light gray background */
+  transition: transform 0.2s; /* Smooth scale animation */
+}
+
+/* Plant card hover effect - slight zoom */
+.plantCard:hover {
+  transform: scale(1.05);   /* Enlarge by 5% on hover */
+}
+
+/* Plant thumbnail image */
+.plantImg {
+  width: 100%;              /* Full width of card */
+  height: 150px;            /* Fixed height */
+  object-fit: cover;        /* Crop image to fit without distortion */
+  border-radius: 8px;       /* Rounded corners */
+}
+
+/* Plant name heading inside card */
+.plantCard h3 {
+  margin-top: 0.5rem;       /* Space above heading */
+  font-size: 1.1rem;        /* Slightly larger text */
+}
+
+/* Plant family text inside card */
+.plantCard p {
+  font-size: 0.9rem;        /* Slightly smaller text */
+  color: #555;              /* Medium gray color */
+  border-bottom: solid;     /* Bottom border (separator) */
+}
