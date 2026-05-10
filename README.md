@@ -82,3 +82,6 @@ This example shows how protected API routes are accessed using a JWT token.
     * Jacob Lancaster
     * Zach Oswald
     * Timothy Phelps
+ 
+## Note
+* Originally developed as a team project in a GitHub organization, this is my personal mirror of the repository.
